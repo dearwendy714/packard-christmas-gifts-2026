@@ -1,0 +1,580 @@
+
+/* ==================================
+   PACKARDS INTERNATIONAL
+   Unwrapping the Joy — 2026
+   ================================== */
+
+:root {
+    --cranberry: #8B2635;
+    --evergreen: #35513D;
+    --gold: #B49A5C;
+    --ivory: #F7F1E5;
+    --brown: #695C45;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: var(--ivory);
+    color: var(--evergreen);
+    font-family: Georgia, serif;
+}
+
+/* Main Gallery */
+
+.gallery {
+    position: relative;
+    min-height: 100vh;
+    max-width: 1600px;
+    margin: 0 auto;
+    padding: 30px 20px 35px;
+    overflow: hidden;
+}
+
+/* Christmas Illustrations */
+
+.decoration {
+    position: absolute;
+    width: clamp(100px, 16vw, 240px);
+    height: auto;
+    pointer-events: none;
+    z-index: 0;
+}
+
+.decoration-left {
+    bottom: 20px;
+    left: 20px;
+}
+
+.decoration-right {
+    bottom: 20px;
+    right: 20px;
+}
+
+/* Header */
+
+.gallery-header {
+    position: relative;
+    z-index: 1;
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.eyebrow {
+    font-family: Arial, sans-serif;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin: 0 0 12px;
+}
+
+h1 {
+    color: var(--cranberry);
+    font-size: clamp(32px, 5vw, 52px);
+    font-weight: normal;
+    margin: 0;
+}
+
+.subtitle {
+    color: var(--brown);
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    margin: 10px 0 0;
+}
+
+/* Carousel */
+
+.carousel {
+    position: relative;
+    z-index: 1;
+    width: min(72%, 950px);
+    margin: 0 auto;
+}
+
+.photo-container {
+    position: relative;
+    background: transparent;
+}
+
+#carousel-image {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 3 / 2;
+    object-fit: contain;
+    border: 5px solid var(--gold);
+    background: var(--ivory);
+    box-shadow: 0 5px 15px #00000020;
+}
+
+/* Navigation Buttons */
+
+.nav-button {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 52px;
+    height: 58px;
+    border: 2px solid var(--gold);
+    border-radius: 7px;
+    background: var(--cranberry);
+    color: var(--ivory);
+    font-size: 27px;
+    cursor: pointer;
+    transition: background 0.2s ease;
+}
+
+.nav-button:hover {
+    background: var(--evergreen);
+}
+
+.nav-button:focus-visible {
+    outline: 3px solid var(--evergreen);
+    outline-offset: 4px;
+}
+
+.prev {
+    left: -68px;
+}
+
+.next {
+    right: -68px;
+}
+
+/* Footer */
+
+.gallery-footer {
+    text-align: center;
+    padding-top: 20px;
+}
+
+#photo-counter {
+    font-family: Arial, sans-serif;
+    font-size: 20px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin: 0;
+}
+
+.holiday-message {
+    color: var(--cranberry);
+    font-size: 30px;
+    font-style: italic;
+    font-weight: normal;
+    margin: 22px 0 10px;
+}
+
+.gallery-instructions {
+    color: var(--brown);
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+    line-height: 1.5;
+    margin: 0;
+}
+
+/* Tablet */
+
+@media (max-width: 900px) {
+
+    .decoration {
+        width: 120px;
+    }
+
+    .carousel {
+        width: 80%;
+    }
+
+    .gallery {
+        padding-bottom: 140px;
+    }
+
+    .prev {
+        left: -55px;
+    }
+
+    .next {
+        right: -55px;
+    }
+
+    .nav-button {
+        width: 44px;
+        height: 50px;
+    }
+}
+
+/* Mobile */
+
+@media (max-width: 600px) {
+
+    .gallery {
+        padding: 22px 12px 125px;
+    }
+
+    .gallery-header {
+        margin-bottom: 20px;
+    }
+
+    .eyebrow {
+        font-size: 10px;
+        letter-spacing: 2px;
+    }
+
+    h1 {
+        font-size: 32px;
+    }
+
+    .subtitle {
+        font-size: 13px;
+    }
+
+    .carousel {
+        width: 100%;
+    }
+
+    #carousel-image {
+        border-width: 3px;
+    }
+
+    .nav-button {
+        width: 44px;
+        height: 48px;
+        font-size: 22px;
+    }
+
+    .prev {
+        left: 8px;
+    }
+
+    .next {
+        right: 8px;
+    }
+
+    .decoration {
+        width: 100px;
+        bottom: 12px;
+    }
+
+    .decoration-left {
+        left: 12px;
+    }
+
+    .decoration-right {
+        right: 12px;
+    }
+
+    #photo-counter {
+        font-size: 18px;
+    }
+
+    .holiday-message {
+        font-size: 25px;
+    }
+
+    .gallery-instructions {
+        font-size: 13px;
+    }
+}
+
+/* ==================================
+   GALLERY LAYOUT REFINEMENTS
+   ================================== */
+
+.gallery {
+    min-height: auto;
+    padding: 30px 20px 45px;
+}
+
+.decoration {
+    width: clamp(100px, 17vw, 260px);
+    bottom: 25px;
+}
+
+.decoration-left {
+    left: 15px;
+}
+
+.decoration-right {
+    right: 15px;
+}
+
+.gallery-footer {
+    padding-top: 20px;
+    padding-bottom: 15px;
+}
+
+/* Tablet and Mobile */
+
+@media (max-width: 900px) {
+
+    .gallery {
+        padding-bottom: 160px;
+    }
+
+    .decoration {
+        width: 140px;
+        bottom: 15px;
+    }
+}
+
+@media (max-width: 600px) {
+
+    .gallery {
+        padding: 22px 12px 130px;
+    }
+
+    .decoration {
+        width: 110px;
+        bottom: 10px;
+    }
+}
+
+/* FINAL VISUAL REFINEMENTS */
+
+.gallery {
+    padding: 25px 20px 30px;
+}
+
+.gallery-header {
+    margin-bottom: 20px;
+}
+
+.carousel {
+    width: min(65%, 850px);
+}
+
+#carousel-image {
+    max-height: 58vh;
+    object-fit: contain;
+}
+
+.decoration {
+    width: clamp(100px, 15vw, 220px);
+    bottom: 20px;
+}
+
+.decoration-left {
+    left: 25px;
+}
+
+.decoration-right {
+    right: 25px;
+}
+
+.gallery-footer {
+    padding-top: 15px;
+    padding-bottom: 10px;
+}
+
+.holiday-message {
+    margin: 18px 0 8px;
+}
+
+/* Tablet */
+
+@media (max-width: 900px) {
+
+    .carousel {
+        width: 80%;
+    }
+
+    .gallery {
+        padding-bottom: 160px;
+    }
+
+    .decoration {
+        width: 130px;
+    }
+}
+
+/* Mobile */
+
+@media (max-width: 600px) {
+
+    .gallery {
+        padding: 22px 12px 130px;
+    }
+
+    .carousel {
+        width: 100%;
+    }
+
+    .decoration {
+        width: 105px;
+        bottom: 12px;
+    }
+
+    .decoration-left {
+        left: 12px;
+    }
+
+    .decoration-right {
+        right: 12px;
+    }
+}
+
+/* Refine the photograph frame */
+
+.photo-container {
+    width: fit-content;
+    max-width: 100%;
+    margin: 0 auto;
+}
+
+#carousel-image {
+    width: auto;
+    height: auto;
+    max-width: 100%;
+    max-height: 58vh;
+    aspect-ratio: auto;
+    object-fit: contain;
+}
+
+@media (max-width: 600px) {
+
+    #carousel-image {
+        max-width: 100%;
+        max-height: 45vh;
+    }
+}
+
+/* Larger festive corner illustrations */
+
+@media (min-width: 901px) {
+
+    .decoration {
+        width: clamp(220px, 23vw, 340px);
+        bottom: 65px;
+    }
+
+    .decoration-left {
+        left: 5%;
+    }
+
+    .decoration-right {
+        right: 5%;
+    }
+}
+
+/* ==================================
+   VINTAGE CHRISTMAS PAPER TEXTURE
+   ================================== */
+
+body {
+    background-color: #F7F1E5;
+    background-image: url("assets/paper-texture.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 100vh;
+}
+
+.gallery {
+    background: transparent;
+}
+
+/* Warm antique gold photo frame */
+
+#carousel-image {
+    border-color: #B49A5C;
+    box-shadow: 0 5px 18px rgba(85, 60, 30, 0.18);
+}
+
+/* Vintage botanical header accent */
+
+.christmas-sprig {
+    display: block;
+    width: 240px;
+    max-width: 65%;
+    height: auto;
+    margin: 8px auto 0;
+}
+
+.gallery-header {
+    margin-bottom: 12px;
+}
+
+/* Mobile adjustment */
+
+@media (max-width: 600px) {
+    .christmas-sprig {
+        width: 80px;
+        margin: 6px auto 0;
+    }
+}
+
+/* Italian Christmas closing message */
+
+.holiday-message {
+    margin: 16px 0 4px;
+    font-size: clamp(25px, 3vw, 34px);
+    font-style: italic;
+    color: var(--cranberry);
+}
+
+.italian-translation {
+    font-family: Georgia, serif;
+    font-size: 16px;
+    font-style: italic;
+    color: var(--brown);
+    margin: 0 0 12px;
+}
+
+.gallery-instructions {
+    font-size: 15px;
+    color: var(--evergreen);
+    margin: 0;
+}
+
+/* Final mobile layout refinements */
+
+@media (max-width: 600px) {
+
+    .gallery {
+        padding: 20px 12px 155px;
+    }
+
+    .photo-container {
+        width: 100%;
+        aspect-ratio: 3 / 2;
+    }
+
+    #carousel-image {
+        width: 100%;
+        height: 100%;
+        max-height: none;
+        object-fit: contain;
+        background: transparent;
+    }
+
+    .christmas-sprig {
+        width: 210px;
+        max-width: 75%;
+    }
+
+    .decoration {
+        width: 135px;
+        max-width: 36%;
+        bottom: 15px;
+    }
+
+    .decoration-left {
+        left: 12px;
+    }
+
+    .decoration-right {
+        right: 12px;
+    }
+
+    .gallery-footer {
+        padding-top: 15px;
+        padding-bottom: 0;
+    }
+
+    .gallery-instructions {
+        font-size: 14px;
+        line-height: 1.5;
+    }
+}
